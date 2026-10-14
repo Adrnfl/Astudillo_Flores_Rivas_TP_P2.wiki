@@ -5,7 +5,7 @@ Este proyecto implementa un sisema modular para gestionar usuarios, entrenadores
 Esta desarrollado en C# usando los principios SOLID
 
 **Contenido de esta documentación**
-1. [Analisis del problema]()
+1. [Analisis del problema](https://github.com/Adrnfl/Astudillo_Flores_Rivas_TP_P2/wiki/1.-Analisis-del-programa)
 2. [Requerimientos]()
 3. [Modelado UML]()
 4. [Diseño de subsistemas]()
