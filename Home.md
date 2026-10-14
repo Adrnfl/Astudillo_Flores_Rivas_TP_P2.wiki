@@ -8,5 +8,5 @@ Esta desarrollado en C# usando los principios SOLID
 1. [Analisis del problema](https://github.com/Adrnfl/Astudillo_Flores_Rivas_TP_P2/wiki/1.-Analisis-del-programa)
 2. [Requerimientos](https://github.com/Adrnfl/Astudillo_Flores_Rivas_TP_P2/wiki/2.-Requerimientos)
 3. [Modelado UML](https://github.com/Adrnfl/Astudillo_Flores_Rivas_TP_P2/wiki/3.-Modelado-UML)
-4. [Diseño de subsistemas]()
+4. [Diseño de subsistemas](https://github.com/Adrnfl/Astudillo_Flores_Rivas_TP_P2/wiki/4.-Dise%C3%B1o-de-subsistemas)
 
